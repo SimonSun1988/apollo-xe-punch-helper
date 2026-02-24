@@ -1,0 +1,20 @@
+{
+  "name": "apollo-xe-punch-helper",
+  "version": "1.0.0",
+  "description": "Apollo XE 自動打卡幫手",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "punch-in": "node index.js punch-in",
+    "punch-out": "node index.js punch-out",
+    "check-workday": "node index.js check-workday"
+  },
+  "dependencies": {
+    "puppeteer-core": "^21.5.2",
+    "cron": "^3.1.6",
+    "moment": "^2.30.1",
+    "moment-timezone": "^0.5.45",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  }
+}
